@@ -17,6 +17,7 @@
 * There is no validation added yet
 
 # Screenshots
+<img width="400" height="444" alt="image" src="https://github.com/user-attachments/assets/f57e1e8d-c9a7-4827-a824-1b1aee1aac5d" />
 
 
 # Bug Fixes
