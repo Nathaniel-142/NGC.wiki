@@ -1,12 +1,12 @@
 # Software Required
-VS Code
-Live Server
+* VS Code
+* Live Server
 
 # Hardware Required
-PC
-Monitor
-Mouse
-Keyboard
+* PC
+* Monitor
+* Mouse
+* Keyboard
 
 # Browser or Platform Requirements
-Chrome/Edge
+* Chrome/Edge
