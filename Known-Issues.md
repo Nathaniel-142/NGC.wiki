@@ -9,3 +9,4 @@
 * Fix the nav bar
 * Log-In System
 * Allow users to see what events theyve booked in for
+* Individual Event Pages
