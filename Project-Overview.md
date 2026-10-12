@@ -1,4 +1,4 @@
-# Newcastle Games Convention
+# Project Title
 
 
 # Project Purpose
